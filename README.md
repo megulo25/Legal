@@ -32,3 +32,9 @@ terms and conditions: https://megulo25.github.io/Legal/GitWise/tos
 privacy policy: https://megulo25.github.io/Legal/VirtualLine/privacy
 
 terms and conditions: https://megulo25.github.io/Legal/VirtualLine/toc
+# Addis Market Time
+privacy policy: https://megulo25.github.io/Legal/AddisMarketTime/privacy
+
+support page: https://megulo25.github.io/Legal/AddisMarketTime/support
+
+delete account page: https://megulo25.github.io/Legal/AddisMarketTime/deleteAccount
