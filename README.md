@@ -4,37 +4,37 @@ This repo will house all links related to legal stuff for each project
 
 # DMAASD
 
-privacy policy: https://megulo25.github.io/Legal/DMAASD/privacy
+privacy policy: https://legal.meguloabebe.com/DMAASD/privacy
 
-support page: https://megulo25.github.io/Legal/DMAASD/support
+support page: https://legal.meguloabebe.com/DMAASD/support
 
 ### Delete account page
 
-https://megulo25.github.io/Legal/DMAASD/deleteAccount
+https://legal.meguloabebe.com/DMAASD/deleteAccount
 
 - This simple webpage has been created because Google Play requires a link to steps on how to delete your account
 - This webpage will simply illustrate the steps to deleting your account and data.
 
 # Addis Tab
-privacy policy: https://megulo25.github.io/Legal/AddisTab/privacy
+privacy policy: https://legal.meguloabebe.com/AddisTab/privacy
 
-terms and conditions: https://megulo25.github.io/Legal/AddisTab/termsAndConditions
+terms and conditions: https://legal.meguloabebe.com/AddisTab/termsAndConditions
 
 # GitWise
 
-privacy policy: https://megulo25.github.io/Legal/GitWise/privacy
+privacy policy: https://legal.meguloabebe.com/GitWise/privacy
 
-support page: https://megulo25.github.io/Legal/GitWise/support
+support page: https://legal.meguloabebe.com/GitWise/support
 
-terms and conditions: https://megulo25.github.io/Legal/GitWise/tos
+terms and conditions: https://legal.meguloabebe.com/GitWise/tos
 
 # Virtual Line
-privacy policy: https://megulo25.github.io/Legal/VirtualLine/privacy
+privacy policy: https://legal.meguloabebe.com/VirtualLine/privacy
 
-terms and conditions: https://megulo25.github.io/Legal/VirtualLine/toc
+terms and conditions: https://legal.meguloabebe.com/VirtualLine/toc
 # Addis Market Time
-privacy policy: https://megulo25.github.io/Legal/AddisMarketTime/privacy
+privacy policy: https://legal.meguloabebe.com/AddisMarketTime/privacy
 
-support page: https://megulo25.github.io/Legal/AddisMarketTime/support
+support page: https://legal.meguloabebe.com/AddisMarketTime/support
 
-delete account page: https://megulo25.github.io/Legal/AddisMarketTime/deleteAccount
+delete account page: https://legal.meguloabebe.com/AddisMarketTime/deleteAccount
