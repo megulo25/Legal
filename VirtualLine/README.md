@@ -1,16 +1,9 @@
-# VirtualLine-privacy-policy
+# Virtual Line
 
-## Privacy Policy (index.html)
+## Privacy Policy (privacy.html)
 
-URL: https://megulo25.github.io/VirtualLine-privacy-policy
+URL: https://legal.meguloabebe.com/VirtualLine/privacy
 
-## Support Page (support.html)
+## Terms and Conditions (toc.html)
 
-URL: https://megulo25.github.io/VirtualLine-privacy-policy/support
-
-## Delete Account Page (deleteAccount.html)
-
-URL: https://megulo25.github.io/VirtualLine-privacy-policy/deleteAccount
-
-- This simple webpage has been created because Google Play requires a link to steps on how to delete your account
-- This webpage will simply illustrate the steps to deleting your account and data.
+URL: https://legal.meguloabebe.com/VirtualLine/toc

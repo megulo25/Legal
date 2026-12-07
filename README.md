@@ -2,6 +2,8 @@
 
 This repo will house all links related to legal stuff for each project
 
+The pages are published with GitHub Pages at https://legal.meguloabebe.com (contact: contact@meguloabebe.com).
+
 # DMAASD
 
 privacy policy: https://legal.meguloabebe.com/DMAASD/privacy
@@ -19,6 +21,8 @@ https://legal.meguloabebe.com/DMAASD/deleteAccount
 privacy policy: https://legal.meguloabebe.com/AddisTab/privacy
 
 terms and conditions: https://legal.meguloabebe.com/AddisTab/termsAndConditions
+
+support page: https://legal.meguloabebe.com/AddisTab/support
 
 # GitWise
 
